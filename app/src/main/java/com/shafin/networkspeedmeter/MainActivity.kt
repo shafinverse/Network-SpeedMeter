@@ -168,11 +168,11 @@ class MainActivity : AppCompatActivity() {
             background = GradientDrawable().apply { setColor((accent and 0x00FFFFFF) or 0x33000000); cornerRadius = dp(22).toFloat() }
         }
         val bar = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(dp(6), dp(6), dp(6), dp(6)) }
-        pill.addView(bubble, FrameLayout.LayoutParams(0, FrameLayout.LayoutParams.MATCH_PARENT))
+        pill.addView(bubble, FrameLayout.LayoutParams(0, dp(54)))
         pill.addView(bar, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT))
         pill.post {
             bubbleW = (pill.width - dp(12)) / 2
-            bubble.layoutParams = FrameLayout.LayoutParams(bubbleW, FrameLayout.LayoutParams.MATCH_PARENT).apply { topMargin = dp(6); bottomMargin = dp(6) }
+            bubble.layoutParams = FrameLayout.LayoutParams(bubbleW, dp(54)).apply { topMargin = dp(6) }
             moveBubble(tab, false)
         }
         val pillWrap = FrameLayout(this).apply { setPadding(dp(32), 0, dp(32), dp(24)) }
