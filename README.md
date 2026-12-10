@@ -37,7 +37,7 @@ A lightweight Android app that shows your internet speed live in the status bar 
 
 ## Install
 
-1. Open the [Releases](https://github.com/shafinverse/NetworkSpeedMeter/releases) page and download `Network-SpeedMeter.apk` from the newest release.
+1. Open the [Releases](https://github.com/shafinverse/Network-SpeedMeter/releases) page and download `Network-SpeedMeter.apk` from the newest release.
 2. Open the file on your phone. Allow **Install unknown apps** when asked.
 3. Allow notifications, so the status bar speed and notification can show.
 4. Open the app → ⋮ → **Settings** → **Data limit & usage** → **Grant usage access**, and turn on Network SpeedMeter. Without this, mobile and Wi-Fi totals stay at zero.
